@@ -4,6 +4,11 @@
 [![Docker Image](https://img.shields.io/badge/docker-ghcr.io-blue)](https://github.com/tokuhirom/dbmate-deployer/pkgs/container/dbmate-deployer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+> [!WARNING]
+> **This project is no longer maintained and will be archived.**
+> The repository will be made read-only. No further updates, bug fixes, or security patches will be provided, and issues and pull requests will not be accepted.
+> Existing releases and Docker images remain available, but please consider migrating to an alternative solution. Feel free to fork this repository if you wish to continue its development.
+
 Database migration tool using [dbmate](https://github.com/amacneil/dbmate) with version-based migration management via S3-compatible storage.
 
 ## Features
